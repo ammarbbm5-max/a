@@ -1,3 +1,4 @@
+-- Raw URL: https://raw.githubusercontent.com/ammarbbm5-max/a/refs/heads/main/GameMain.lua
 -- ============================================================
 --  UNIFIED VIP SECURITY, ANTI-BAN (10M NET FIX), ANTI-CRASH & GAME RUNTIME
 --  Fixed Login / Auth Session Flow + Merged & Deduplicated Layers
